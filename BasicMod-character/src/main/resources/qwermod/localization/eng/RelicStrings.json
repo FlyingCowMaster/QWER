@@ -1,0 +1,17 @@
+{
+  "${modID}:RelicID": {
+    "NAME": "Good Relic",
+    "FLAVOR": "Flavor text displayed in detailed relic view.",
+    "DESCRIPTIONS": [
+      "Gain [E] at the start of your turn. [E] is an energy icon."
+    ]
+  },
+
+  "${modID}:PaleShard": {
+    "NAME": "Pale Shard",
+    "FLAVOR": "A shard of something. Its smooth, sharp, and pale.",
+    "DESCRIPTIONS": [
+      "Start of combat, gain #b%d #yStrength and #yDexterity"
+    ]
+  }
+}

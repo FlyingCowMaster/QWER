@@ -1,0 +1,99 @@
+{
+  "${modID}:ExampleCard": {
+    "NAME": "Name",
+    "DESCRIPTION": "Description. NL Second line.",
+    "UPGRADE_DESCRIPTION": "This will automatically be used if the card is upgraded. Remove it if unneeded.",
+    "EXTENDED_DESCRIPTION": [
+      "You can put more text in here.",
+      "If you need to use it for stuff.",
+      "Blizzard is a good example for this."
+    ]
+  },
+
+  "${modID}:AreaBeam": {
+    "NAME": "Area Beam",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies."
+  },
+
+  "${modID}:ConjureArmor": {
+    "NAME": "Conjure Armor",
+    "DESCRIPTION": "For every !M! block, lose !M! block and gain 1 Plated Armor."
+  },
+
+    "${modID}:Strike": {
+      "NAME": "Strike",
+      "DESCRIPTION": "Deal !D! damage."
+  },
+
+  "${modID}:Defend": {
+    "NAME": "Defend",
+    "DESCRIPTION": "Gain !B! Block."
+  },
+
+  "${modID}:PiercingStrike": {
+    "NAME": "Piercing Strike",
+    "DESCRIPTION": "Deal !D! damage. NL Ignores Block."
+  },
+
+  "${modID}:DualDefend": {
+    "NAME": "Dual Defend",
+    "DESCRIPTION": "Gain !B! Block !M! times."
+  },
+
+  "${modID}:TriBeam": {
+    "NAME": "Tri Beam",
+    "DESCRIPTION": "Deal !D! damage !M! times."
+  },
+
+  "${modID}:LayeredDefense": {
+    "NAME": "Layered Defense",
+    "DESCRIPTION": "Gain !B! Block !M! times."
+  },
+
+  "${modID}:BarrierShards": {
+    "NAME": "Barrier Shards",
+    "DESCRIPTION": "When your block breaks, deal damage equal to highest amount of block you had to a random enemy"
+  },
+
+  "${modID}:BarrierStorm": {
+    "NAME": "Barrier Storm",
+    "DESCRIPTION": "Deal !D! damage x times, NL where x is your dexterity."
+  },
+
+  "${modID}:OffensiveFlow": {
+    "NAME": "Offensive Flow",
+    "DESCRIPTION": "Deal !D! damage. NL Gain !M! Strength. NL At the end of this turn, lose !M! Strength."
+  },
+
+  "${modID}:DefensiveFlow": {
+    "NAME": "Defensive Flow",
+    "DESCRIPTION": "Gain !B! Block. NL Gain !M! Dexterity. NL At the end of this turn, lose !M! Dexterity."
+  },
+
+  "${modID}:CloneBarrier": {
+    "NAME": "Clone Barrier",
+    "DESCRIPTION": "Next turn, gain Block equal to current Block."
+  },
+
+  "${modID}:Overexertion": {
+    "NAME": "Overexertion",
+    "DESCRIPTION": "Gain [R]. NL Draw 3 cards. NL Next turn, lose 1 Strength and Dexterity. NL Exhaust.",
+    "UPGRADE_DESCRIPTION": "Gain [R] [R]. NL Draw 3 cards. NL Next turn, lose 1 Strength and Dexterity. NL Exhaust."
+  },
+
+  "${modID}:Reposition": {
+    "NAME": "Reposition",
+    "DESCRIPTION": "For every !M! block, lose !M! block and draw 1 card."
+  },
+
+  "${modID}:StrengthSurge": {
+    "NAME": "Strength Surge",
+    "DESCRIPTION": "Double your Strength. NL Next turn, lose half your strength.",
+    "UPGRADE_DESCRIPTION": "Double your Strength. NL Gain [R]. NL Next turn, lose half your strength."
+  },
+
+  "${modID}:HystericalStrength": {
+    "NAME": "Hysterical Strength",
+    "DESCRIPTION": "Gain !M! Strength. NL Whenever you play an attack, lose 1 HP."
+  }
+}
